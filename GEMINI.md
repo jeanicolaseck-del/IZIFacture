@@ -123,7 +123,7 @@ IZIFacture/
 - **UI & Styles** : Tailwind CSS `^3.4.1`, `lucide-react` `^1.91.0`, `clsx` `^2.1.1`, `tailwind-merge` `^3.7.3`, police `Inter` via `next/font/google`.
 - **Dates & PDF** : `date-fns` `^4.4.0` (locale `fr`), `@react-pdf/renderer` `^4.9.2`.
 - **Qualité & Tests** : `vitest` `^3.2.7`, `eslint` (`eslint-config-next` `14.2.35`), `prettier` `^3.10.3`.
-- **Environnement** : `"engines": { "node": "20.x" }` (machine locale sous Node 26 ; compatible Vercel Node 20 LTS).
+- **Environnement** : `"engines": { "node": "26.x" }` (machine locale sous Node 26 ; cible Vercel Node 26).
 
 ---
 
