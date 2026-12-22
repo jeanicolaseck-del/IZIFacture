@@ -8,13 +8,25 @@ const inter = Inter({
   display: "swap",
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://izi-facture-six.vercel.app";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "IZIFacture — Facturation simple pour entrepreneurs",
+    default: "IZIFacture — La facturation simple et moderne en FCFA",
     template: "%s | IZIFacture",
   },
   description:
-    "Créez, envoyez et suivez vos factures en FCFA avec TVA automatique et suivi des paiements.",
+    "Créez des factures professionnelles en FCFA avec TVA à 18% calculée automatiquement, suivez vos paiements et gérez vos clients depuis une seule interface.",
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: siteUrl,
+    siteName: "IZIFacture",
+    title: "IZIFacture — La facturation simple et moderne en FCFA",
+    description:
+      "Fini les factures bricolées sur Word et Excel. Factures PDF en FCFA, TVA 18% automatique et suivi des encaissements.",
+  },
 };
 
 export default function RootLayout({
